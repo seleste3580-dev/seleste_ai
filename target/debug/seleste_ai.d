@@ -1,0 +1,1 @@
+/data/data/com.termux/files/home/seleste_ai/target/debug/seleste_ai: /data/data/com.termux/files/home/seleste_ai/src/llm.rs /data/data/com.termux/files/home/seleste_ai/src/logger.rs /data/data/com.termux/files/home/seleste_ai/src/main.rs /data/data/com.termux/files/home/seleste_ai/src/memory.rs /data/data/com.termux/files/home/seleste_ai/src/tools.rs
